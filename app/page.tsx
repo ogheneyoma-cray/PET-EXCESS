@@ -128,37 +128,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Categories Strip */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-24">
-        <p className="section-label text-center mb-12">Shop by Category</p>
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-          {[
-            { name: 'Tops', seed: 'pex-cat-tops' },
-            { name: 'Bottoms', seed: 'pex-cat-bottoms' },
-            { name: 'Dresses', seed: 'pex-cat-dresses' },
-            { name: 'Outerwear', seed: 'pex-cat-outer' },
-          ].map((cat) => (
-            <Link
-              key={cat.name}
-              href={`/shop?category=${cat.name.toLowerCase()}`}
-              className="group relative aspect-[3/4] overflow-hidden bg-parchment"
-            >
-              <Image
-                src={`https://picsum.photos/seed/${cat.seed}/400/530`}
-                alt={cat.name}
-                fill
-                sizes="(max-width: 640px) 50vw, 25vw"
-                className="object-cover transition-transform duration-700 group-hover:scale-105 opacity-60"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-ink/60 via-transparent to-transparent" />
-              <span className="absolute bottom-4 left-4 font-display text-2xl font-light text-white tracking-wide">
-                {cat.name}
-              </span>
-            </Link>
-          ))}
-        </div>
-      </section>
-
       {/* Trust Badges */}
       <section className="border-t border-border">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
