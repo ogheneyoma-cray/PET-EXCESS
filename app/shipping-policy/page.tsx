@@ -49,7 +49,7 @@ export default function ShippingPolicyPage() {
 
         <Section title="Tracking Your Order">
           <p>
-            Once your order is dispatched, you will receive an email and SMS notification containing your tracking number and a link to the courier&apos;s tracking portal. You can use this to monitor your delivery in real time. If you have not received tracking information within 3 business days of placing your order, please contact us at care@petexcess.com.
+            Once your order is dispatched, you will receive an email and SMS notification containing your tracking number and a link to the courier&apos;s tracking portal. You can use this to monitor your delivery in real time. If you have not received tracking information within 3 business days of placing your order, please contact us at csteam@petexcess.com.
           </p>
         </Section>
 
@@ -64,7 +64,7 @@ export default function ShippingPolicyPage() {
 
         <Section title="Damaged or Lost Parcels">
           <p>
-            If your order arrives damaged, please photograph the packaging and the damaged item(s) immediately and email them to care@petexcess.com within 48 hours of delivery. We will investigate and, where the damage occurred during transit, arrange a replacement or full refund at no cost to you.
+            If your order arrives damaged, please photograph the packaging and the damaged item(s) immediately and email them to csteam@petexcess.com within 48 hours of delivery. We will investigate and, where the damage occurred during transit, arrange a replacement or full refund at no cost to you.
           </p>
           <p>
             If your tracking shows your parcel as delivered but you have not received it, please first check with neighbours and your building management, then contact us. We will raise a claim with the courier on your behalf. Lost parcels confirmed by the courier will be replaced or refunded.
@@ -73,7 +73,7 @@ export default function ShippingPolicyPage() {
 
         <Section title="Contact Us">
           <p>
-            For any shipping enquiries, contact our team at <Link href="/contact" className="text-forest underline">care@petexcess.com</Link> or call +234 904 318 4326.
+            For any shipping enquiries, contact our team at <Link href="/contact" className="text-forest underline">csteam@petexcess.com</Link> or call 09041797862.
           </p>
         </Section>
       </div>

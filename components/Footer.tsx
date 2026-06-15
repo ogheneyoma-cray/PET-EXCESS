@@ -77,18 +77,18 @@ export default function Footer() {
               </p>
               <p>
                 <a
-                  href="mailto:care@petexcess.com"
+                  href="mailto:csteam@petexcess.com"
                   className="font-body text-sm text-white/80 hover:text-white transition-colors duration-200"
                 >
-                  care@petexcess.com
+                  csteam@petexcess.com
                 </a>
               </p>
               <p>
                 <a
-                  href="tel:+2349043184326"
+                  href="tel:09041797862"
                   className="font-body text-sm text-white/80 hover:text-white transition-colors duration-200"
                 >
-                  +234 904 318 4326
+                  09041797862
                 </a>
               </p>
               <div className="pt-1">

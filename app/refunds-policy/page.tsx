@@ -22,7 +22,7 @@ export default function RefundsPolicyPage() {
 
         <Section title="Return Window">
           <p>
-            You may return eligible items within <strong>14 calendar days</strong> of the delivery date. Returns requested after 14 days will not be accepted unless the item is faulty or was incorrectly sent. To initiate a return, you must notify us before the 14-day window closes by emailing care@petexcess.com with your order number and reason for return.
+            You may return eligible items within <strong>14 calendar days</strong> of the delivery date. Returns requested after 14 days will not be accepted unless the item is faulty or was incorrectly sent. To initiate a return, you must notify us before the 14-day window closes by emailing csteam@petexcess.com with your order number and reason for return.
           </p>
         </Section>
 
@@ -51,7 +51,7 @@ export default function RefundsPolicyPage() {
         <Section title="Return Process">
           <p>To return an item, follow these steps:</p>
           <ol>
-            <li>Email care@petexcess.com with your order number, the item(s) you wish to return, and the reason for return.</li>
+            <li>Email csteam@petexcess.com with your order number, the item(s) you wish to return, and the reason for return.</li>
             <li>We will respond within 1–2 business days with return instructions and a return address.</li>
             <li>Package the item securely and ship to the address provided. We recommend using a tracked service, as we cannot be responsible for items lost in return transit.</li>
             <li>Share the tracking number with us so we can monitor the return.</li>
@@ -84,7 +84,7 @@ export default function RefundsPolicyPage() {
 
         <Section title="Contact">
           <p>
-            For any returns or refunds enquiries, contact us at <Link href="/contact" className="text-forest underline">care@petexcess.com</Link> or +234 904 318 4326.
+            For any returns or refunds enquiries, contact us at <Link href="/contact" className="text-forest underline">csteam@petexcess.com</Link> or 09041797862.
           </p>
         </Section>
       </div>

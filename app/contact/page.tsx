@@ -9,11 +9,11 @@ const faqs = [
   },
   {
     q: 'What is your return and refund policy?',
-    a: 'We accept returns on unworn, unwashed items with tags still attached within 14 days of delivery. To initiate a return, email us at care@petexcess.com with your order number and the reason for return. We will provide a return address and instructions. Once we receive and inspect the item, refunds are processed within 5–7 business days to the original payment method. Please note that original shipping costs are non-refundable unless the return is due to a fault on our part.',
+    a: 'We accept returns on unworn, unwashed items with tags still attached within 14 days of delivery. To initiate a return, email us at csteam@petexcess.com with your order number and the reason for return. We will provide a return address and instructions. Once we receive and inspect the item, refunds are processed within 5–7 business days to the original payment method. Please note that original shipping costs are non-refundable unless the return is due to a fault on our part.',
   },
   {
     q: 'How do I know which size to order?',
-    a: 'Each product page includes a size guide specific to that garment type. We recommend measuring your chest, waist, and hips and comparing against the size chart rather than ordering your usual size, as fit can vary between categories. Our pieces are generally true to size with a slight relaxed cut. If you are between sizes, we suggest sizing up for oversized and structured pieces and sizing down for form-fitting knits. If in doubt, email us at care@petexcess.com with your measurements and we will advise.',
+    a: 'Each product page includes a size guide specific to that garment type. We recommend measuring your chest, waist, and hips and comparing against the size chart rather than ordering your usual size, as fit can vary between categories. Our pieces are generally true to size with a slight relaxed cut. If you are between sizes, we suggest sizing up for oversized and structured pieces and sizing down for form-fitting knits. If in doubt, email us at csteam@petexcess.com with your measurements and we will advise.',
   },
   {
     q: 'Do you accept payments in both Naira and foreign currencies?',
@@ -21,7 +21,7 @@ const faqs = [
   },
   {
     q: 'Can I modify or cancel my order after placing it?',
-    a: 'We begin processing orders quickly to ensure fast dispatch, so modifications or cancellations are only possible within 2 hours of placing your order. To request a change, please contact us immediately at care@petexcess.com or call +234 904 318 4326 with your order number. After the 2-hour window, the order will have entered our fulfilment process and cannot be modified. In that case, you are welcome to return the item once received under our standard returns policy.',
+    a: 'We begin processing orders quickly to ensure fast dispatch, so modifications or cancellations are only possible within 2 hours of placing your order. To request a change, please contact us immediately at csteam@petexcess.com or call 09041797862 with your order number. After the 2-hour window, the order will have entered our fulfilment process and cannot be modified. In that case, you are welcome to return the item once received under our standard returns policy.',
   },
 ]
 
@@ -146,8 +146,8 @@ export default function ContactPage() {
                 </svg>
                 <div>
                   <p className="font-body text-2xs tracking-widest uppercase text-muted mb-1">Email</p>
-                  <a href="mailto:care@petexcess.com" className="font-body text-sm text-ink hover:text-forest transition-colors">
-                    care@petexcess.com
+                  <a href="mailto:csteam@petexcess.com" className="font-body text-sm text-ink hover:text-forest transition-colors">
+                    csteam@petexcess.com
                   </a>
                 </div>
               </div>
@@ -158,8 +158,8 @@ export default function ContactPage() {
                 </svg>
                 <div>
                   <p className="font-body text-2xs tracking-widest uppercase text-muted mb-1">Phone</p>
-                  <a href="tel:+2349043184326" className="font-body text-sm text-ink hover:text-forest transition-colors">
-                    +234 904 318 4326
+                  <a href="tel:09041797862" className="font-body text-sm text-ink hover:text-forest transition-colors">
+                    09041797862
                   </a>
                 </div>
               </div>

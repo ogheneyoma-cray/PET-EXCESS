@@ -19,7 +19,7 @@ export default function PrivacyPolicyPage() {
             Pet-Excess (&quot;we&quot;, &quot;us&quot;, &quot;our&quot;) is committed to protecting your personal data and respecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website and make purchases from us. Please read this policy carefully. If you disagree with its terms, please discontinue use of the site.
           </p>
           <p>
-            Our store is operated from Flat 1, No. 13 Sapele Crescent, Kaduna, Kaduna State, Nigeria. You may contact our data team at care@petexcess.com.
+            Our store is operated from Flat 1, No. 13 Sapele Crescent, Kaduna, Kaduna State, Nigeria. You may contact our data team at csteam@petexcess.com.
           </p>
         </Section>
 
@@ -60,7 +60,7 @@ export default function PrivacyPolicyPage() {
 
         <Section title="Data Retention">
           <p>
-            We retain your personal data for as long as necessary to provide our services and comply with legal obligations. Order records are retained for a minimum of 6 years for accounting and tax purposes. You may request deletion of your personal data at any time by contacting us at care@petexcess.com, subject to our legal retention requirements.
+            We retain your personal data for as long as necessary to provide our services and comply with legal obligations. Order records are retained for a minimum of 6 years for accounting and tax purposes. You may request deletion of your personal data at any time by contacting us at csteam@petexcess.com, subject to our legal retention requirements.
           </p>
         </Section>
 
@@ -80,7 +80,7 @@ export default function PrivacyPolicyPage() {
             <li>Withdraw consent where processing is based on consent.</li>
           </ul>
           <p>
-            To exercise any of these rights, contact us at care@petexcess.com.
+            To exercise any of these rights, contact us at csteam@petexcess.com.
           </p>
         </Section>
 
@@ -92,7 +92,7 @@ export default function PrivacyPolicyPage() {
 
         <Section title="Contact">
           <p>
-            For any privacy-related enquiries, contact us at <Link href="/contact" className="text-forest underline">care@petexcess.com</Link>.
+            For any privacy-related enquiries, contact us at <Link href="/contact" className="text-forest underline">csteam@petexcess.com</Link>.
           </p>
         </Section>
       </div>

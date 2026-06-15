@@ -76,7 +76,7 @@ export default function TermsPage() {
 
         <Section title="11. Contact">
           <p>
-            For any questions regarding these Terms and Conditions, contact us at <Link href="/contact" className="text-forest underline">care@petexcess.com</Link> or +234 904 318 4326.
+            For any questions regarding these Terms and Conditions, contact us at <Link href="/contact" className="text-forest underline">csteam@petexcess.com</Link> or 09041797862.
           </p>
         </Section>
       </div>

@@ -162,10 +162,10 @@ export default function Header() {
 
             <div className="mt-auto px-6 pb-8">
               <p className="font-body text-xs text-muted tracking-wide">
-                care@petexcess.com
+                csteam@petexcess.com
               </p>
               <p className="font-body text-xs text-muted mt-1">
-                +234 904 318 4326
+                09041797862
               </p>
             </div>
           </div>

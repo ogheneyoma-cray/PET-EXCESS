@@ -49,14 +49,14 @@ export default function OrderConfirmationPage({ searchParams }: PageProps) {
         <p>
           If you have any questions about your order, please contact us at{' '}
           <a
-            href="mailto:care@petexcess.com"
+            href="mailto:csteam@petexcess.com"
             className="text-forest underline underline-offset-2"
           >
-            care@petexcess.com
+            csteam@petexcess.com
           </a>{' '}
           or call{' '}
-          <a href="tel:+2349043184326" className="text-forest underline underline-offset-2">
-            +234 904 318 4326
+          <a href="tel:09041797862" className="text-forest underline underline-offset-2">
+            09041797862
           </a>{' '}
           quoting your order number.
         </p>
